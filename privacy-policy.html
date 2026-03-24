@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TuneBridge</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 60px auto; padding: 0 24px; color: #111; line-height: 1.7; }
+    h1 { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+    h2 { font-size: 16px; font-weight: 600; margin-top: 32px; }
+    p, li { font-size: 15px; color: #333; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 40px; }
+    a { color: #1db954; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">TuneBridge Chrome Extension &mdash; Last updated: March 2026</p>
+
+  <h2>Overview</h2>
+  <p>TuneBridge is a browser extension that helps you find on Spotify the song currently playing on YouTube. This policy explains what data the extension accesses and how it is handled.</p>
+
+  <h2>Data we collect</h2>
+  <p>This extension does <strong>not</strong> collect, transmit, or store any personal data on external servers. Specifically:</p>
+  <ul>
+    <li><strong>YouTube video title:</strong> Read from the active tab solely to perform a Spotify search. It is never stored or sent anywhere other than the Spotify API.</li>
+    <li><strong>Spotify access token:</strong> Obtained via OAuth 2.0 (PKCE flow) after you sign in. Stored locally in your browser using <code>chrome.storage.local</code>. Used only to query the Spotify API on your behalf.</li>
+    <li><strong>Search cache:</strong> Search results are temporarily cached in <code>chrome.storage.session</code> (cleared when the browser session ends) to avoid redundant API calls.</li>
+  </ul>
+
+  <h2>Data we do not collect</h2>
+  <ul>
+    <li>We do not collect your name, email address, or any Spotify profile information.</li>
+    <li>We do not track your browsing history or listening habits.</li>
+    <li>We do not share any data with third parties.</li>
+    <li>We do not use analytics or advertising services of any kind.</li>
+  </ul>
+
+  <h2>Third-party services</h2>
+  <p>This extension communicates with:</p>
+  <ul>
+    <li><strong>Spotify API</strong> (<a href="https://developer.spotify.com">developer.spotify.com</a>) — to search for tracks and save them to your library or playlists. Spotify's own <a href="https://www.spotify.com/legal/privacy-policy/">Privacy Policy</a> applies to all interactions with their API.</li>
+    <li><strong>YouTube</strong> — the extension reads the video title from the currently active YouTube tab. No data is sent to YouTube.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The extension requests the following browser permissions:</p>
+  <ul>
+    <li><strong>activeTab:</strong> To read the title of the current YouTube video.</li>
+    <li><strong>storage:</strong> To store your Spotify token locally in the browser.</li>
+    <li><strong>identity:</strong> To open the Spotify OAuth login flow securely.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>Your Spotify token is stored locally until you sign out via the extension or clear your browser data. Session cache is cleared automatically when the browser session ends. No data is retained on any external server.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy is updated, the new version will be published at this URL with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions about this privacy policy, you can open an issue on the extension's repository or contact the developer directly.</p>
+
+</body>
+</html>
